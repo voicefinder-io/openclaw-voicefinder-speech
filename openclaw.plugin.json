@@ -1,0 +1,29 @@
+{
+  "id": "voicefinder-speech",
+  "name": "Voicefinder",
+  "description": "Voicefinder Voyager 1 text-to-speech: 800+ voices in 55+ languages, emotion tags, and AudioSeal + C2PA marking on every file.",
+  "categories": ["voice"],
+  "capabilityCatalogEntry": "./dist/capability-catalog.js",
+  "activation": {
+    "onStartup": false
+  },
+  "reload": {
+    "turnHandover": true
+  },
+  "setup": {
+    "providers": [
+      {
+        "id": "voicefinder",
+        "envVars": ["VOICEFINDER_API_KEY"]
+      }
+    ]
+  },
+  "contracts": {
+    "speechProviders": ["voicefinder"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

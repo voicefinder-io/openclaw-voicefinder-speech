@@ -1,0 +1,75 @@
+{
+  "name": "@voicefinder/openclaw-voicefinder-speech",
+  "version": "0.1.0",
+  "description": "Voicefinder text-to-speech for OpenClaw: Voyager 1 voices in 55+ languages, emotion tags, AudioSeal and C2PA marking.",
+  "license": "MIT",
+  "author": "Voicefinder <support@voicefinder.io>",
+  "homepage": "https://github.com/voicefinder-io/openclaw-voicefinder-speech#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voicefinder-io/openclaw-voicefinder-speech.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voicefinder-io/openclaw-voicefinder-speech/issues",
+    "email": "support@voicefinder.io"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "tts",
+    "text-to-speech",
+    "voice",
+    "voicefinder"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/",
+    "assets/",
+    "openclaw.plugin.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --maxWorkers=1",
+    "test:live": "VOICEFINDER_LIVE=1 vitest run --maxWorkers=1 test/live.test.ts",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.12.14"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "openclaw": "2026.12.15",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "install": {
+      "npmSpec": "@voicefinder/openclaw-voicefinder-speech",
+      "clawhubSpec": "clawhub:@voicefinder/openclaw-voicefinder-speech",
+      "minHostVersion": ">=2026.12.14"
+    },
+    "compat": {
+      "pluginApi": ">=2026.12.14",
+      "minGatewayVersion": "2026.12.14"
+    },
+    "build": {
+      "openclawVersion": "2026.12.15",
+      "pluginSdkVersion": "2026.12.15"
+    }
+  }
+}
