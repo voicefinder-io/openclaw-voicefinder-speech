@@ -1,7 +1,7 @@
 {
   "name": "@voicefinder/openclaw-voicefinder-speech",
-  "version": "0.1.0",
-  "description": "Voicefinder text-to-speech for OpenClaw: Voyager 1 voices in 55+ languages, emotion tags, AudioSeal and C2PA marking.",
+  "version": "0.1.1",
+  "description": "Give your OpenClaw agent a voice people want to listen to: 800+ expressive Voyager 1 voices in 68 languages and accents, directed like an actor with emotion tags and free-text direction. For replies, voice notes and phone calls.",
   "license": "MIT",
   "author": "Voicefinder <support@voicefinder.io>",
   "homepage": "https://github.com/voicefinder-io/openclaw-voicefinder-speech#readme",

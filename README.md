@@ -1,9 +1,14 @@
 # Voicefinder speech plugin for OpenClaw
 
 [Voicefinder](https://voicefinder.io) text-to-speech for [OpenClaw](https://github.com/openclaw/openclaw).
-It adds a `voicefinder` speech provider that uses the Voyager 1 model over HTTP: 800+ voices in
-55+ languages and accents, emotion tags such as `[cheerful]` or `[whispers]`, and an AudioSeal
-watermark plus C2PA Content Credentials in every file.
+Give your agent a voice people actually want to listen to. The plugin adds a `voicefinder`
+speech provider powered by Voyager 1: 800+ expressive voices in 68 languages and accents, from
+warm narrators to energetic ad reads.
+
+- **Direct it like an actor.** Emotion tags such as `[cheerful]` or `[whispers]` inside the text,
+  plus an `instruct` note in plain words ("as if sharing a secret"), change how each line is performed.
+- **Per-reply control.** Switch voice, language, speed, style and emotion intensity reply by reply.
+- **Everywhere your agent talks.** MP3 for replies and voice notes, 8 kHz PCM for phone calls.
 
 This plugin is built and maintained by Voicefinder, the company behind the API.
 
